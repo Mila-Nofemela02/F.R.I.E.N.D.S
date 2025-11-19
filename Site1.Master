@@ -1,0 +1,75 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="F.R.I.E.N.D.S.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style1 {
+            width: 100%;
+        }
+        .auto-style2 {
+            margin-right: 0px;
+        }
+        .auto-style3 {
+            text-align: center;
+        }
+        </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            
+            <table class="auto-style1">
+                <tr>
+                    <td style="text-align: center">
+                        <asp:ImageButton ID="ImageButton1" runat="server" Height="377px" ImageUrl="~/Images/M&amp;O Final logo.png" Width="682px" />
+                    </td>
+                </tr>
+                <tr>
+                    <td style="font-family: 'Copperplate Gothic Bold'; font-size: xx-large; text-align: center; font-weight: 700;">
+                        <asp:Menu ID="Menu1" runat="server" Orientation="Horizontal" style="text-align: center" BackColor="White" ForeColor="#1AB3E7" OnMenuItemClick="Menu1_MenuItemClick">
+                            <Items>
+                                <asp:MenuItem NavigateUrl="~/HOME.aspx" Text="HOME" Value="H O M E "></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/ABOUTUS.aspx" Text="ABOUT US " Value="A B O U T  U S "></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/CONTACTUS.aspx" Text="CONTACT US " Value="New Item"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/HOME AND LIVING.aspx" Text="HOME &amp; LIVING" Value="HOME &amp; LIVING"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/CLOTHING.aspx" Text="CLOTHING" Value="CLOTHING"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/PHONECASES.aspx" Text="PHONE CASES" Value="PHONE CASES"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/BAGS.aspx" Text="BAGS" Value="BAGS"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/FAQ.aspx" Text="FAQ" Value="FAQ"></asp:MenuItem>
+                            </Items>
+                            <StaticMenuItemStyle HorizontalPadding="32px" />
+                            <StaticSelectedStyle ItemSpacing="200px" />
+                        </asp:Menu>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="font-family: 'Copperplate Gothic Bold'; font-size: xx-large; font-weight: 700;" class="auto-style3">
+                        <asp:Button ID="btnCreateAccount" runat="server" Height="35px" OnClick="btnCreateAccount_Click" Text="Create Account" Width="125px" />
+                        <asp:Button ID="btnLogin" runat="server" OnClick="btnLogin_Click" Text="Login" CssClass="auto-style2" Height="35px" Width="101px" />
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;<asp:TextBox ID="txtGlobalSearch" runat="server" Height="30px" Width="142px" OnTextChanged="txtGlobalSearch_TextChanged"></asp:TextBox>
+                        <asp:ImageButton ID="ImageButton3" runat="server" Height="38px" ImageUrl="~/Images/search icon.jpg" OnClick="ImageButton3_Click1" Width="64px" />
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align: justify-all" >
+                        <asp:ImageButton ID="ImageButton2" runat="server" Height="381px" ImageUrl="~/Images/friends banner inspo .png" Width="1868px" style="text-align: center" CssClass="auto-style2" />
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </td>
+                </tr>
+            </table>
+            
+        </div>
+    </form>
+</body>
+</html>

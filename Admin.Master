@@ -1,0 +1,68 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Admin.master.cs" Inherits="F.R.I.E.N.D.S.Admin" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style2 {
+            font-size: x-large;
+        }
+        .auto-style3 {
+            text-align: center;
+        }
+        .newStyle1 {
+        }
+        .auto-style4 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            
+            <table style="width: 100%;">
+                <tr>
+                    <td class="auto-style3">
+                        <asp:ImageButton ID="ImageButton1" runat="server" ImageUrl="~/Images/admin.jpg" Height="346px" Width="404px" />
+                    </td>
+                </tr>
+                <tr class="newStyle1">
+                    <td class="auto-style4" "justify-content:center">
+                        <asp:Menu ID="Menu1" runat="server" CssClass="auto-style2" Orientation="Horizontal">
+                            <Items>
+                                <asp:MenuItem NavigateUrl="~/AdminHome.aspx" Text="Home" Value="Home"></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/AddNewUser.aspx" Text="Add new user " Value="Add new user "></asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/Delete.aspx" Text="Delete" Value="Delete">
+                                    <asp:MenuItem NavigateUrl="~/DeleteHL.aspx" Text="Home&amp;Living" Value="Home&amp;Living"></asp:MenuItem>
+                                    <asp:MenuItem NavigateUrl="~/DeleteClothing.aspx" Text="Clothing" Value="Clothing"></asp:MenuItem>
+                                    <asp:MenuItem NavigateUrl="~/DeleteCases.aspx" Text="Cases" Value="Cases"></asp:MenuItem>
+                                    <asp:MenuItem NavigateUrl="~/DeleteBags.aspx" Text="Bags" Value="Bags"></asp:MenuItem>
+                                </asp:MenuItem>
+                                <asp:MenuItem NavigateUrl="~/UpdateProduct.aspx" Text="Update Product" Value="Update Product">
+                                    <asp:MenuItem NavigateUrl="~/Appliances.aspx" Text="Home &amp; Living" Value="Home &amp; Living"></asp:MenuItem>
+                                    <asp:MenuItem NavigateUrl="~/Cases.aspx" Text="Phone Cases" Value="Phone Cases"></asp:MenuItem>
+                                    <asp:MenuItem NavigateUrl="~/F.R.I.E.N.D.S.Clothing.aspx" Text="Clothing" Value="Clothing"></asp:MenuItem>
+                                    <asp:MenuItem NavigateUrl="~/Totebag.aspx" Text="Bags" Value="Bags"></asp:MenuItem>
+                                </asp:MenuItem>
+                            </Items>
+                            <StaticMenuItemStyle HorizontalPadding="50px" />
+                        </asp:Menu>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </td>
+                </tr>
+            </table>
+            
+        </div>
+    </form>
+</body>
+</html>

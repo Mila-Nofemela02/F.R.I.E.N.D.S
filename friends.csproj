@@ -1,0 +1,486 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{2AB0874C-A50E-4A0B-853E-4CAE520E728E}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>F.R.I.E.N.D.S</RootNamespace>
+    <AssemblyName>F.R.I.E.N.D.S</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44331</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="ABOUTUS.aspx" />
+    <Content Include="AcoountInformation.aspx" />
+    <Content Include="AddNewUser.aspx" />
+    <Content Include="AdminHome.aspx" />
+    <Content Include="Appliances.aspx" />
+    <Content Include="App_Data\F.r.i.e.n.d.sGalore.mdf" />
+    <Content Include="BAGS.aspx" />
+    <Content Include="Cases.aspx" />
+    <Content Include="CLOTHING.aspx" />
+    <Content Include="CONTACTUS.aspx" />
+    <Content Include="CreateAccount.aspx" />
+    <Content Include="CustomerInfo.aspx" />
+    <Content Include="Delete.aspx" />
+    <Content Include="DeleteBags.aspx" />
+    <Content Include="DeleteCases.aspx" />
+    <Content Include="DeleteClothing.aspx" />
+    <Content Include="DeleteHL.aspx" />
+    <Content Include="Employees\chris.jpg" />
+    <Content Include="Employees\justin2.jpg" />
+    <Content Include="Employees\kylie.jpg" />
+    <Content Include="Employees\mbali2.jpg" />
+    <Content Include="Employees\MILAR.png" />
+    <Content Include="Employees\olo.png" />
+    <Content Include="Employees\pic10.jpg" />
+    <Content Include="Employees\pic11.jpeg" />
+    <Content Include="Employees\tyty.jpeg" />
+    <Content Include="F.R.I.E.N.D.S.Clothing.aspx" />
+    <Content Include="FAQ.aspx" />
+    <Content Include="GlobalBag.aspx" />
+    <Content Include="GlobalSearch.aspx" />
+    <Content Include="HOME AND LIVING.aspx" />
+    <Content Include="HOME.aspx" />
+    <Content Include="Images\ABOUT US .png" />
+    <Content Include="Images\admin.jpg" />
+    <Content Include="Images\CONTACT US.jpg" />
+    <Content Include="Images\CreateAccount.gif" />
+    <Content Include="Images\FAQ.jpg" />
+    <Content Include="Images\faq1.jpg" />
+    <Content Include="Images\olo.png" />
+    <Content Include="Images\search icon.jpg" />
+    <Content Include="Login.aspx" />
+    <Content Include="MERCH - CLOTHING\3BLACK.png" />
+    <Content Include="MERCH - CLOTHING\3BLUE.png" />
+    <Content Include="MERCH - CLOTHING\3BROWN.png" />
+    <Content Include="MERCH - CLOTHING\3PINK.png" />
+    <Content Include="MERCH - CLOTHING\abb.png" />
+    <Content Include="MERCH - CLOTHING\aBlue.png" />
+    <Content Include="MERCH - CLOTHING\aBrown.png" />
+    <Content Include="MERCH - CLOTHING\aCyan.png" />
+    <Content Include="MERCH - CLOTHING\aCyann.png" />
+    <Content Include="MERCH - CLOTHING\aGold.png" />
+    <Content Include="MERCH - CLOTHING\aMaroon.png" />
+    <Content Include="MERCH - CLOTHING\aOlive.png" />
+    <Content Include="MERCH - CLOTHING\aPurple.png" />
+    <Content Include="MERCH - CLOTHING\aRedd.png" />
+    <Content Include="MERCH - CLOTHING\aROSEE.png" />
+    <Content Include="MERCH - CLOTHING\aRosie.png" />
+    <Content Include="MERCH - CLOTHING\aSMILEY.png" />
+    <Content Include="MERCH - CLOTHING\b2.png" />
+    <Content Include="MERCH - CLOTHING\BLACK T.jpeg" />
+    <Content Include="MERCH - CLOTHING\BLOCKS.png" />
+    <Content Include="MERCH - CLOTHING\BLUE T.jpeg" />
+    <Content Include="MERCH - CLOTHING\bluecase.png" />
+    <Content Include="MERCH - CLOTHING\bNAVY.png" />
+    <Content Include="MERCH - CLOTHING\bPink.png" />
+    <Content Include="MERCH - CLOTHING\BROWN.png" />
+    <Content Include="MERCH - CLOTHING\CAPP.png" />
+    <Content Include="Images\friends banner inspo .png" />
+    <Content Include="Images\M&amp;O Final logo.png" />
+    <Content Include="Images\MILAR.png" />
+    <Content Include="MERCH - CLOTHING\CAP.png" />
+    <Content Include="MERCH - CLOTHING\CAP2.png" />
+    <Content Include="MERCH - CLOTHING\CAP3.png" />
+    <Content Include="MERCH - CLOTHING\CAP4.png" />
+    <Content Include="MERCH - CLOTHING\CASE.png" />
+    <Content Include="MERCH - CLOTHING\CASE1.png" />
+    <Content Include="MERCH - CLOTHING\CASE2.png" />
+    <Content Include="MERCH - CLOTHING\CASE3.png" />
+    <Content Include="MERCH - CLOTHING\Cases\BEIGE.png" />
+    <Content Include="MERCH - CLOTHING\Cases\blackcase.png" />
+    <Content Include="MERCH - CLOTHING\Cases\bluecase.png" />
+    <Content Include="MERCH - CLOTHING\Cases\brownCase.png" />
+    <Content Include="MERCH - CLOTHING\Cases\cyanCase.png" />
+    <Content Include="MERCH - CLOTHING\Cases\goldcase.png" />
+    <Content Include="MERCH - CLOTHING\Cases\greencase.png" />
+    <Content Include="MERCH - CLOTHING\Cases\marrooncase.png" />
+    <Content Include="MERCH - CLOTHING\Cases\olivecase.png" />
+    <Content Include="MERCH - CLOTHING\Cases\orangeCase.png" />
+    <Content Include="MERCH - CLOTHING\Cases\purplecase.png" />
+    <Content Include="MERCH - CLOTHING\Cases\redcase.png" />
+    <Content Include="MERCH - CLOTHING\CLOTHING 1.png" />
+    <Content Include="MERCH - CLOTHING\CLOTHING 2.png" />
+    <Content Include="MERCH - CLOTHING\CLOTHING3.png" />
+    <Content Include="MERCH - CLOTHING\F PINK.png" />
+    <Content Include="MERCH - CLOTHING\F RED.png" />
+    <Content Include="MERCH - CLOTHING\FCASE BLACK.png" />
+    <Content Include="MERCH - CLOTHING\FCASE BLUE .png" />
+    <Content Include="MERCH - CLOTHING\FCASE BLUE LEAPARD.png" />
+    <Content Include="MERCH - CLOTHING\FCASE NAVY.png" />
+    <Content Include="MERCH - CLOTHING\FCASE PINK.png" />
+    <Content Include="MERCH - CLOTHING\goldcase.png" />
+    <Content Include="MERCH - CLOTHING\GRAY T.jpeg" />
+    <Content Include="MERCH - CLOTHING\GRAY.png" />
+    <Content Include="MERCH - CLOTHING\GREEN T.jpeg" />
+    <Content Include="MERCH - CLOTHING\greencase.png" />
+    <Content Include="MERCH - CLOTHING\jersey1.png" />
+    <Content Include="MERCH - CLOTHING\jersey2.png" />
+    <Content Include="MERCH - CLOTHING\jersey3.png" />
+    <Content Include="MERCH - CLOTHING\jersey4.png" />
+    <Content Include="MERCH - CLOTHING\LIGHTBLUE T.jpeg" />
+    <Content Include="MERCH - CLOTHING\marrooncase.png" />
+    <Content Include="MERCH - CLOTHING\mug1.png" />
+    <Content Include="MERCH - CLOTHING\mug2.png" />
+    <Content Include="MERCH - CLOTHING\mug4.png" />
+    <Content Include="MERCH - CLOTHING\mugg.png" />
+    <Content Include="MERCH - CLOTHING\NAVY HB.png" />
+    <Content Include="MERCH - CLOTHING\olivecase.png" />
+    <Content Include="MERCH - CLOTHING\OrangeC.png" />
+    <Content Include="MERCH - CLOTHING\p3.png" />
+    <Content Include="MERCH - CLOTHING\PGreen.png" />
+    <Content Include="MERCH - CLOTHING\pillow.png" />
+    <Content Include="MERCH - CLOTHING\pillow1.png" />
+    <Content Include="MERCH - CLOTHING\pillow2.png" />
+    <Content Include="MERCH - CLOTHING\pillow3.png" />
+    <Content Include="MERCH - CLOTHING\PINK HB.png" />
+    <Content Include="MERCH - CLOTHING\PINK POLOO.png" />
+    <Content Include="MERCH - CLOTHING\PINK T.jpeg" />
+    <Content Include="MERCH - CLOTHING\PPink.png" />
+    <Content Include="MERCH - CLOTHING\PRed.png" />
+    <Content Include="MERCH - CLOTHING\purplecase.png" />
+    <Content Include="MERCH - CLOTHING\purse1.png" />
+    <Content Include="MERCH - CLOTHING\purse2.png" />
+    <Content Include="MERCH - CLOTHING\purse3.png" />
+    <Content Include="MERCH - CLOTHING\purse4.png" />
+    <Content Include="MERCH - CLOTHING\RED HB.png" />
+    <Content Include="MERCH - CLOTHING\RED.png" />
+    <Content Include="MERCH - CLOTHING\redcase.png" />
+    <Content Include="MERCH - CLOTHING\T GREEN.png" />
+    <Content Include="MERCH - CLOTHING\TOTE 2.png" />
+    <Content Include="MERCH - CLOTHING\TOTE.png" />
+    <Content Include="MERCH - CLOTHING\TOTE1.png" />
+    <Content Include="MERCH - CLOTHING\TOTE3.png" />
+    <Content Include="MERCH - CLOTHING\WHITE HB.png" />
+    <Content Include="MERCH - CLOTHING\WhiTe.png" />
+    <Content Include="MERCH - CLOTHING\YELLOW.jpeg" />
+    <Content Include="Message.aspx" />
+    <Content Include="PHONECASES.aspx" />
+    <Content Include="Totebag.aspx" />
+    <Content Include="UpdateProduct.aspx" />
+    <Content Include="ViewAll.aspx" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ABOUTUS.aspx.cs">
+      <DependentUpon>ABOUTUS.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ABOUTUS.aspx.designer.cs">
+      <DependentUpon>ABOUTUS.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AcoountInformation.aspx.cs">
+      <DependentUpon>AcoountInformation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AcoountInformation.aspx.designer.cs">
+      <DependentUpon>AcoountInformation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AddNewUser.aspx.cs">
+      <DependentUpon>AddNewUser.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddNewUser.aspx.designer.cs">
+      <DependentUpon>AddNewUser.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin.Master.cs">
+      <DependentUpon>Admin.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin.Master.designer.cs">
+      <DependentUpon>Admin.Master</DependentUpon>
+    </Compile>
+    <Compile Include="AdminHome.aspx.cs">
+      <DependentUpon>AdminHome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AdminHome.aspx.designer.cs">
+      <DependentUpon>AdminHome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Appliances.aspx.cs">
+      <DependentUpon>Appliances.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Appliances.aspx.designer.cs">
+      <DependentUpon>Appliances.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="BAGS.aspx.cs">
+      <DependentUpon>BAGS.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="BAGS.aspx.designer.cs">
+      <DependentUpon>BAGS.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Cases.aspx.cs">
+      <DependentUpon>Cases.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cases.aspx.designer.cs">
+      <DependentUpon>Cases.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CLOTHING.aspx.cs">
+      <DependentUpon>CLOTHING.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CLOTHING.aspx.designer.cs">
+      <DependentUpon>CLOTHING.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CONTACTUS.aspx.cs">
+      <DependentUpon>CONTACTUS.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CONTACTUS.aspx.designer.cs">
+      <DependentUpon>CONTACTUS.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CreateAccount.aspx.cs">
+      <DependentUpon>CreateAccount.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CreateAccount.aspx.designer.cs">
+      <DependentUpon>CreateAccount.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerInfo.aspx.cs">
+      <DependentUpon>CustomerInfo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CustomerInfo.aspx.designer.cs">
+      <DependentUpon>CustomerInfo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Delete.aspx.cs">
+      <DependentUpon>Delete.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Delete.aspx.designer.cs">
+      <DependentUpon>Delete.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DeleteBags.aspx.cs">
+      <DependentUpon>DeleteBags.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DeleteBags.aspx.designer.cs">
+      <DependentUpon>DeleteBags.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DeleteCases.aspx.cs">
+      <DependentUpon>DeleteCases.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DeleteCases.aspx.designer.cs">
+      <DependentUpon>DeleteCases.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DeleteClothing.aspx.cs">
+      <DependentUpon>DeleteClothing.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DeleteClothing.aspx.designer.cs">
+      <DependentUpon>DeleteClothing.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DeleteHL.aspx.cs">
+      <DependentUpon>DeleteHL.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DeleteHL.aspx.designer.cs">
+      <DependentUpon>DeleteHL.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="F.R.I.E.N.D.S.Clothing.aspx.cs">
+      <DependentUpon>F.R.I.E.N.D.S.Clothing.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="F.R.I.E.N.D.S.Clothing.aspx.designer.cs">
+      <DependentUpon>F.R.I.E.N.D.S.Clothing.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FAQ.aspx.cs">
+      <DependentUpon>FAQ.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FAQ.aspx.designer.cs">
+      <DependentUpon>FAQ.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GlobalBag.aspx.cs">
+      <DependentUpon>GlobalBag.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GlobalBag.aspx.designer.cs">
+      <DependentUpon>GlobalBag.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GlobalSearch.aspx.cs">
+      <DependentUpon>GlobalSearch.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GlobalSearch.aspx.designer.cs">
+      <DependentUpon>GlobalSearch.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HOME AND LIVING.aspx.cs">
+      <DependentUpon>HOME AND LIVING.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HOME AND LIVING.aspx.designer.cs">
+      <DependentUpon>HOME AND LIVING.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HOME.aspx.cs">
+      <DependentUpon>HOME.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HOME.aspx.designer.cs">
+      <DependentUpon>HOME.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Message.aspx.cs">
+      <DependentUpon>Message.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Message.aspx.designer.cs">
+      <DependentUpon>Message.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PHONECASES.aspx.cs">
+      <DependentUpon>PHONECASES.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PHONECASES.aspx.designer.cs">
+      <DependentUpon>PHONECASES.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Site1.Master.cs">
+      <DependentUpon>Site1.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Site1.Master.designer.cs">
+      <DependentUpon>Site1.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Totebag.aspx.cs">
+      <DependentUpon>Totebag.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Totebag.aspx.designer.cs">
+      <DependentUpon>Totebag.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UpdateProduct.aspx.cs">
+      <DependentUpon>UpdateProduct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="UpdateProduct.aspx.designer.cs">
+      <DependentUpon>UpdateProduct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ViewAll.aspx.cs">
+      <DependentUpon>ViewAll.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ViewAll.aspx.designer.cs">
+      <DependentUpon>ViewAll.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="MERCH - CLOTHING\pillow.psd" />
+    <Content Include="Admin.Master" />
+    <None Include="packages.config" />
+    <Content Include="Site1.Master" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>60591</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44331/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
